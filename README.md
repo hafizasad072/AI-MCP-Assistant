@@ -160,7 +160,7 @@ Configure the Ollama URL and model name according to your OllamaOptions configur
 Navigate to the frontend:
 
 ```powershell
-cd local-ai-ui
+cd MCP.UI
 ```
 
 Install dependencies:
@@ -275,7 +275,7 @@ data: {"type":"done"}
 ```text
 LocalAI/
 │
-├── LocalAI.Api/
+├── AI.API
 │   ├── Configuration/
 │   ├── Controllers/
 │   │   └── ChatController.cs
@@ -297,7 +297,7 @@ LocalAI/
 ├── McpServer/
 │   └── McpServer.csproj
 │
-└── local-ai-ui/
+└── MCP.UI/
     └── src/
         ├── services/
         │   └── chatService.js
