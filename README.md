@@ -35,6 +35,22 @@ The application uses Ollama with Llama 3.1 to understand user requests, discover
 | Streaming | Server-Sent Events |
 | MCP Transport | STDIO |
 
+
+## MCP Client Console
+
+The repository also includes a standalone C# console application demonstrating MCP Client integration.
+
+**[McpClient](https://github.com/hafizasad072/AI-MCP-Assistant/tree/main/McpClient)**
+
+This console application demonstrates how to:
+
+- Connect to an MCP Server.
+- Discover available MCP tools.
+- Execute MCP tools from a C# application.
+- Retrieve and display tool execution results.
+
+It provides a simple starting point for understanding MCP communication independently of the React frontend and ASP.NET Core API.
+
 ## Architecture
 
 ```text
